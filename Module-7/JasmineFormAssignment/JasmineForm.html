@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jasmine's Customer Registration Form</title>
+
+<!-- CSS styling for the registration form -->
+<style>
+
+/* Style the overall page */
+body {
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Style the registration form */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Style the form input fields */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #e8b4c8;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Style the Submit button */
+button {
+    background-color: #db7093;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Change button color when the mouse hovers over it */
+button:hover {
+    background-color: #c85a80;
+}
+
+/* Style the page heading */
+h1 {
+    color: #c85a80;
+    text-align: center;
+    font-size: 30px;
+}
+
+/* Style the instructions */
+p {
+    text-align: center;
+    color: #666666;
+    font-size: 16px;
+}
+
+</style>
+
+</head>
+<body>
+
+    <h1>Customer Registration Form</h1>
+
+    <p>Please complete all seven fields below.</p>
+    <!-- Customer registration form -->
+<form action="JasmineResponse.php" method="POST">
+
+<!-- First Name field -->
+<label for="firstName">First Name:</label>
+<input type="text" id="firstName" name="firstName" required>
+<br><br>
+
+<!-- Last Name field -->
+<label for="lastName">Last Name:</label>
+<input type="text" id="lastName" name="lastName" required>
+<br><br>
+
+<!-- Email Address field -->
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" required>
+<br><br>
+
+<!-- Age field -->
+<label for="age">Age:</label>
+<input type="number" id="age" name="age" min="18" max="120" required>
+<br><br>
+
+<!-- Date of Birth field -->
+<label for="dob">Date of Birth:</label>
+<input type="date" id="dob" name="dob" required>
+<br><br>
+
+<!-- Phone Number field -->
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone"
+       placeholder="123-456-7890"
+       pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+       required>
+<br><br>
+
+<!-- Preferred Contact Method field -->
+<fieldset>
+    <legend>Preferred Contact Method:</legend>
+
+    <input type="radio" id="emailContact"
+           name="contactMethod" value="Email" required>
+    <label for="emailContact">Email</label>
+
+    <input type="radio" id="phoneContact"
+           name="contactMethod" value="Phone">
+    <label for="phoneContact">Phone</label>
+</fieldset>
+<br><br>
+
+<!-- Submit button -->
+<button type="submit">Submit Registration</button>
+
+
+
+
+
+</form>
+
+</body>
+</html>
